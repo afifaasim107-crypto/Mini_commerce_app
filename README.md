@@ -27,3 +27,6 @@ It is a beginner-friendly project to practice Python GUI development, event hand
 1.Python
 
 2.Tkinter (Python GUI Library)
+
+## Author 
+Afifa Asim
